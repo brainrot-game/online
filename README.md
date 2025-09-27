@@ -57,7 +57,6 @@
 <p dir="ltr"><strong>Brainrot Games</strong> is built for accessibility. Play on the go, at school, or during a lunch break&mdash;no downloads or sign-ups required. Just visit <strong>Brainrot-games.io</strong>&nbsp;and dive in.&nbsp;</p>
 <h2 dir="ltr">Join the Brainrot Community</h2>
 <p dir="ltr"><strong>Brainrot-games.io</strong>&nbsp;isn&rsquo;t just a gaming platform&mdash;it&rsquo;s a community of meme lovers and casual gamers. Compete on leaderboards, share high scores, or pitch your own game ideas at <strong>support@brainrot-games.io</strong>. Our meme-obsessed devs drop new titles weekly, shaped by player feedback, ensuring the chaos never stops.</p>
-Brainrot Games on YOUTUBE
 <h2 dir="ltr">Why Brainrot Games?</h2>
 <p dir="ltr">With a focus on quality, humor, and accessibility, <strong>Brainrot Games</strong> delivers quick, meme-packed experiences that make every session a blast. Whether you&rsquo;re tapping away in <strong>Italian Brainrot Clicker</strong>, strategizing in <strong>Plants vs Brainrots</strong>, or escaping in <strong>Escape From Spider</strong>, our games are crafted to bring joy and keep you hooked. Join millions of players and dive into the madness at <strong>Brainrot-games.io</strong>&nbsp;today&mdash;your next favorite meme adventure is just a click away!</p>
 <div id="gtx-trans" style="position: absolute; left: 444px; top: 98.475px;">
